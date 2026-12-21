@@ -1,0 +1,29 @@
+site_name: Actividad 2-1-4a - Natalia Arce
+site_description: Documentación de los ejercicios 1B, 2B, 3B y 4B
+site_author: Natalia Arce
+site_url: https://nliiia.github.io/actividad2-1-4a/
+repo_url: https://github.com/Nliiia/actividad2-1-4a
+repo_name: Nliiia/actividad2-1-4a
+
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: default
+    primary: deep purple
+    accent: amber
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B: ejercicio1b.md
+  - Ejercicio 2B: ejercicio2b.md
+  - Ejercicio 3B: ejercicio3b.md
+  - Ejercicio 4B: ejercicio4b.md
+
+plugins:
+  - search
